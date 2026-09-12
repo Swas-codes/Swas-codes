@@ -54,6 +54,7 @@
 <h4 align="center">AI / ML</h4>
 <p align="center">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40"/>
 </p>
 
 <h4 align="center">Tools & Platforms</h4>
