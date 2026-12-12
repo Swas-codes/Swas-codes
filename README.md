@@ -18,12 +18,11 @@
   
 📍 Kolkata, India  
 🎓 AIML Undergrad  
-👩🏻‍💻  Currently exploring: `JavaScript` • `React` • `Node.js` • `Python` • `AI/ML`
+👩🏻‍💻  Currently exploring:`AI/ML`
 
 * Building small projects to understand how things actually work.
 * Turning ideas into simple, functional websites.
-* Learning backend development and APIs.
-* Exploring the fundamentals of AI and ML.
+* Learning the fundamentals of AI and ML.
 * Open to learning, collaborating & building cool stuff together.
 <hr>
 
