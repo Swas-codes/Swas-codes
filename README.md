@@ -26,8 +26,9 @@
 * Open to learning, collaborating & building cool stuff together.
 <hr>
 
-<h3 align="center">🛠️ Techs I've Worked With</h3>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F%20Techs%20I've%20Worked%20With-351A43?style=for-the-badge&labelColor=351A43" />
+</p>
 <h4 align="center">Frontend</h4>
 <p align="center">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40"/>
