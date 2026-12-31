@@ -66,7 +66,23 @@
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
 </p>
 <hr>
+<h4 align="center">✦ A Thought to Code By</h4>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=LEARN.+BUILD.+FAIL.+REPEAT." />
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/%E2%80%9CIt's%20fine%20to%20celebrate%20success%2C%20but%20it%20is%20more%20important%20to%20heed%20the%20lessons%20of%20failure.%E2%80%9D-29204A?style=for-the-badge&labelColor=211B3D" />
+</p>
 
+<p align="center">
+  <b>— BILL GATES</b>
+</p>
+
+<p align="center">
+  <sub>✧ Every error is a lesson. Every iteration is progress.</sub>
+</p>
+
+<hr>
  
